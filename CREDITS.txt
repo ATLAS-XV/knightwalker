@@ -1,0 +1,154 @@
+﻿KNIGHTWALKER
+A game by ATLAS-XV
+
+
+Credits and licences
+
+Thank you to everybody whose work is in this game.
+
+Creative Commons Attribution
+
+- Music by Scott Buckley, https://www.scottbuckley.com.au, CC BY 4.0: Crusader, Primal Carnage, Song Of The Forge.
+- Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/:
+  Angevin, Clash Defiant, Crusade, Constancy Part Two, New Hero in Town, The Rule, Death of Kings.
+- Gregorian chant sung by The Tudor Consort, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/): Introit - Resurrexi et Adhuc Tecum Sum, and
+  Sequence - Victimae Paschali Laudes, https://archive.org/details/Giovanni_Animuccia_Missa_Victimae_Paschali_Laudes-7165.
+
+All music was cut, levelled and converted to OGG. The sounds below were cut and mixed.
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/.
+
+- MedievalCombatLoop.mp3 by Yap_Audio_Production, https://freesound.org/s/218522/
+- MedievalArmyMarchingAndChanting.mp3 by Yap_Audio_Production, https://freesound.org/s/218999/
+- Stable Noises- Birds and Horses Neighing.wav by GoodListener, https://freesound.org/s/322443/
+- NPC/Player - Death Groans (Male) by SoundBiterSFX, https://freesound.org/s/731506/ Voiced and produced by VoiceBosch (SoundBiter).
+- Drawing sword from scabbard by giddster, https://freesound.org/s/484298/
+- Plate Armor- Drop 4 by sgossner, https://freesound.org/s/209402/
+- Chainmail Rustle Sound by BeezleFM, https://freesound.org/s/512134/
+- Footsteps - Walking in ChainMail - Loop - WAV by OGsoundFX, https://freesound.org/s/423147/
+- Plate Armor- Hit 4 by sgossner, https://freesound.org/s/209401/
+- Plate Armor- Rustle 3 by sgossner, https://freesound.org/s/209400/
+- Plate Armor- Rustle 5 by sgossner, https://freesound.org/s/209404/
+- Plate Armor- Rustle 4 by sgossner, https://freesound.org/s/209405/
+- Shield Bash Impact by Hybrid_V, https://freesound.org/s/319590/
+- Axe Chop.wav by yadronoff, https://freesound.org/s/320377/
+- Sword Swing B - Strong 01.wav by Glaneur de sons, https://freesound.org/s/420615/
+- Sword Swing B - Strong 04.wav by Glaneur de sons, https://freesound.org/s/420616/
+- Warcry Yarghh! - British Male by theuncertainman, https://freesound.org/s/402645/
+
+The knights and Excalibur
+
+Creative Commons Attribution 4.0, commercial use allowed. All of them were changed by us
+(parts removed, repainted, dirt and wear added).
+
+- St. Lazarus knight by count_zero, https://sketchfab.com/3d-models/st-lazarus-knight-2db06d6b4e114e27b4b6276e2b47fa9e: our Templar.
+- Templar Helmet by Marlon6598, https://sketchfab.com/3d-models/templar-helmet-a7aa70a9ba014d36bd2661a261ec6029: his great helm.
+- Knight Hospitaller by count_zero, https://sketchfab.com/3d-models/knight-hospitaller-2318180827be459e8318cc3ec6ef8f40.
+- 5 Piece Heavy Armor - MetaHuman (rigged) by DevonLux, https://sketchfab.com/3d-models/5-piece-heavy-armor-metahuman-rigged-38758fc7c96847d78dd5f6da4c3db1db,
+  made from Mercenary by Fghdd42, https://sketchfab.com/3d-models/mercenary-69439353368d4a99b358f7211a82d9c2: our English knight.
+- knight by sanyaork, https://sketchfab.com/3d-models/knight-b05342642ee1475985c746a5b64332fc: our French knight.
+- Medieval Bascinet with Visor by Pete.Panousis, https://sketchfab.com/3d-models/medieval-bascinet-with-visor-016b0f84c7394b5ca2006c1af3ba6aec: his helmet.
+- Medieval Knight | Sculpture | Game ready by by__Rx, https://sketchfab.com/3d-models/medieval-knight-sculpture-game-ready-6cdd055b4afa41eb9360dbbfe75c7f10: our Champion.
+- Strong Knight by DJMaesen (bumstrum), https://sketchfab.com/3d-models/strong-knight-9d912e0fedb44b619fbd2a083bbf174f: our Iron Knight.
+- Armored Guard Knight Rig by DM-913 (SuperKapoo913), https://sketchfab.com/3d-models/armored-guard-knight-rig-b7bba7eddb13470b88eb8b24531cb6b3: our Golden
+  Knight. His mantle is the Templar's, by count_zero, dyed by us.
+- Medieval Knight's Long Sword by Hossam (hossam.ahmed), https://sketchfab.com/3d-models/medieval-knights-long-sword-37f97ef25e0a46159c3e07bd231d4c25: blade and handle of Excalibur and of the Eternal Blade; cross, pommel, stones, letters and fire are ours.
+
+Public domain (CC0), credited as thanks
+
+Models and textures from Poly Haven (https://polyhaven.com/license):
+
+- Textures: castle_wall_slates, monastery_stone_floor, brown_mud_03, burned_ground_01, medieval_wood, dark_wooden_planks, rust_coarse_01, rough_linen, brown_leather, rock_boulder_dry, roof_slates_02, rock_tile_floor, snow_02, snow_03
+- Models: dead_quiver_trunk, gothic_statue, rock_09, wine_barrel_01, wooden_barrels_01, wooden_bucket_01, wooden_crate_01, wooden_crate_02, wooden_lantern_01, large_castle_door
+- Sky: fouriesburg_mountain_cloudy, snow_field_puresky
+
+Sounds, cut and layered:
+
+- clank.wav, Empiremonkey https://freesound.org/people/Empiremonkey/sounds/616492/
+- Sword Impact, velcronator https://freesound.org/people/velcronator/sounds/733887/
+- Body fall #5, Joseph Sardin (BigSoundBank) https://bigsoundbank.com/body-fall-5-s2456.html
+- sword against sword.wav, Fenodyrie https://freesound.org/people/Fenodyrie/sounds/568790/
+- Sword_Clash (7).wav, JohnBuhr https://freesound.org/people/JohnBuhr/sounds/326868/
+- Sword clash 1.wav, spycrah https://freesound.org/people/spycrah/sounds/471095/
+- Fire, Foley, Joseph Sardin & Axeline T. (BigSoundBank) https://bigsoundbank.com/fire-foley-s3322.html
+- Sword That Cuts, Joseph Sardin (BigSoundBank) https://bigsoundbank.com/sword-that-cuts-s0127.html
+- stabs.wav, nicktermer https://freesound.org/people/nicktermer/sounds/259542/
+- Small chain #5, Joseph Sardin (BigSoundBank) https://bigsoundbank.com/small-chain-5-s0615.html
+- Armor.wav, CalGre https://freesound.org/people/CalGre/sounds/467120/
+- kitchen utensils, hitting measuring spoon ring.wav, tahutoa https://freesound.org/people/tahutoa/sounds/521210/
+- Steps in the snow #3, Joseph Sardin (BigSoundBank) https://bigsoundbank.com/steps-in-the-snow-3-s3363.html
+- Footstep in the snow #2, Joseph Sardin (BigSoundBank) https://bigsoundbank.com/footstep-in-the-snow-2-s2890.html
+- Horn #1, Joseph Sardin (BigSoundBank) https://bigsoundbank.com/horn-1-s2520.html
+- Horn #5, Joseph Sardin (BigSoundBank) https://bigsoundbank.com/horn-5-s2524.html
+- Sword, Joseph Sardin (BigSoundBank) https://bigsoundbank.com/sword-s0129.html
+- Footsteps Knight team - Walk & run, castle hall, Vrymaa https://freesound.org/people/Vrymaa/sounds/770083/
+- Footsteps Knight - Fight, courtyard, Vrymaa https://freesound.org/people/Vrymaa/sounds/770072/
+- Male Grunts, abraksil https://freesound.org/people/abraksil/sounds/727827/
+- Male Death Sound, Blankened https://freesound.org/people/Blankened/sounds/554443/
+- Voice_Male_Attack_Mono.wav, Nox_Sound https://freesound.org/people/Nox_Sound/sounds/474651/
+- Sword Through the Air, Joseph Sardin (BigSoundBank) https://bigsoundbank.com/sword-through-the-air-s0128.html
+- Whoosh #1, Joseph Sardin (BigSoundBank) https://bigsoundbank.com/whoosh-1-s0572.html
+- Sword Swings.mp3, Sam300Productions https://freesound.org/people/Sam300Productions/sounds/611766/
+- Strong wind and trees #2, Joseph Sardin (BigSoundBank) https://bigsoundbank.com/strong-wind-and-trees-2-s1451.html
+- Whistling of the Wind #2, Joseph Sardin (BigSoundBank) https://bigsoundbank.com/whistling-of-the-wind-2-s0155.html
+- Swing Whoosh.wav, yutface https://freesound.org/people/yutface/sounds/257015/
+- Fast Sword Swing Sound, qubodup https://freesound.org/people/qubodup/sounds/60004/
+- Melee Weapon Swings, deleted_user_3656686 https://freesound.org/people/deleted_user_3656686/sounds/215160/
+- swing.mp3, GaussTheWizard https://freesound.org/people/GaussTheWizard/sounds/367182/
+- axe chop into wood little debris.wav, kyles https://freesound.org/people/kyles/sounds/452554/
+- Knife thrust into wall, NeoSpica https://freesound.org/people/NeoSpica/sounds/504618/
+- Impact: Metal Plate, Sheyvan https://freesound.org/people/Sheyvan/sounds/476121/
+- Fight sword (rubbing), xkeril https://freesound.org/people/xkeril/sounds/815765/
+- Metal Scraping Metal.wav, sentryx86 https://freesound.org/people/sentryx86/sounds/52199/
+- pulling out a sword or knife and putting it back, JoeDoe22 https://freesound.org/people/JoeDoe22/sounds/462579/
+- Sword Unsheathed.wav, XfiXy8 https://freesound.org/people/XfiXy8/sounds/467291/
+- Heavy_Breathing.wav, AbuNijmeh https://freesound.org/people/AbuNijmeh/sounds/319103/
+- Heavy Breathing Man/Boy.WAV, darranambler https://freesound.org/people/darranambler/sounds/321669/
+- Middle Ages War Cry.wav, joelcarrsound https://freesound.org/people/joelcarrsound/sounds/521830/
+- Middle Ages War Cry 3.wav, joelcarrsound https://freesound.org/people/joelcarrsound/sounds/521831/
+- Male Yelling out a War Cry 5 - WITHOUT reverb.wav, WelvynZPorterSamples https://freesound.org/people/WelvynZPorterSamples/sounds/621338/
+- Kingly Yell - NO reverb.wav, WelvynZPorterSamples https://freesound.org/people/WelvynZPorterSamples/sounds/623449/
+- "HA!" - NO reverb.wav, WelvynZPorterSamples https://freesound.org/people/WelvynZPorterSamples/sounds/623441/
+- Voice_AdultMale_PainGrunts_01.wav, MrFossy https://freesound.org/people/MrFossy/sounds/547203/
+- Voice_AdultMale_PainGrunts_02.wav, MrFossy https://freesound.org/people/MrFossy/sounds/547202/
+- Voice_AdultMale_PainGrunts_03.wav, MrFossy https://freesound.org/people/MrFossy/sounds/547201/
+- Voice_AdultMale_PainGrunts_04.wav, MrFossy https://freesound.org/people/MrFossy/sounds/547200/
+- Voice_AdultMale_PainGrunts_05.wav, MrFossy https://freesound.org/people/MrFossy/sounds/547207/
+- Voice_AdultMale_PainGrunts_06.wav, MrFossy https://freesound.org/people/MrFossy/sounds/547206/
+- Voice_AdultMale_PainGrunts_07.wav, MrFossy https://freesound.org/people/MrFossy/sounds/547205/
+- Voice_AdultMale_PainGrunts_08.wav, MrFossy https://freesound.org/people/MrFossy/sounds/547204/
+- Grunt2 - Death Pain.wav, tonsil5 https://freesound.org/people/tonsil5/sounds/416838/
+- Grunt1 - Death Pain.wav, tonsil5 https://freesound.org/people/tonsil5/sounds/416839/
+- Man Dying, Under7dude https://freesound.org/people/Under7dude/sounds/163442/
+- Death Rattle.wav, GentlemanWalrus https://freesound.org/people/GentlemanWalrus/sounds/516766/
+- Body fall_01.wav, deleted_user_2104797 https://freesound.org/people/deleted_user_2104797/sounds/346695/
+- Body fall_02.wav, deleted_user_2104797 https://freesound.org/people/deleted_user_2104797/sounds/346694/
+- Body fall_04.wav, deleted_user_2104797 https://freesound.org/people/deleted_user_2104797/sounds/346692/
+- Metal blade drop, draftcraft https://freesound.org/people/draftcraft/sounds/434332/
+- Dropping Sword, Christopherderp https://freesound.org/people/Christopherderp/sounds/342452/
+- Crows_01.wav, Q.K. https://freesound.org/people/Q.K./sounds/56233/
+- A flag flapping in the wind, at the small village of Assem Souk, in the High Atlas (Morocco)., felix.blume https://freesound.org/people/felix.blume/sounds/154794/
+- TOLLING BELL, SamuelGremaud https://freesound.org/people/SamuelGremaud/sounds/454855/
+- funeral bell-cloche funèbre.wav, aoristos https://freesound.org/people/aoristos/sounds/329324/
+- Chains - heavy, Vrymaa https://freesound.org/people/Vrymaa/sounds/734608/
+- Scary old rusty gate squeaking, ihitokage https://freesound.org/people/ihitokage/sounds/394673/
+- horse's whinny, Kubuzz https://freesound.org/people/Kubuzz/sounds/347036/
+- 6 horses gallop.wav, bruno.auzet https://freesound.org/people/bruno.auzet/sounds/527430/
+- Metal Click.wav, Sheyvan https://freesound.org/people/Sheyvan/sounds/475195/
+- Basic Click Wooden, GameAudio https://freesound.org/people/GameAudio/sounds/220200/
+- Wood Knocking, altfuture https://freesound.org/people/altfuture/sounds/174635/
+
+Other licences
+
+- Font: Alegreya SC, Copyright 2011 The Alegreya Project Authors, SIL Open Font License 1.1.
+- Font: Alegreya Sans, Copyright 2013 The Alegreya Sans Project Authors, SIL Open Font License 1.1.
+- Font: Cinzel, Copyright 2020 The Cinzel Project Authors, SIL Open Font License 1.1.
+- Characters: Paragon: Greystone (Epic Games; his skeleton and his movements) and Shadow Knight Armor (3dpixelpaul), Fab Standard License, for use in Unreal Engine projects.
+- Dungeon Environment / 135+ Assets (PackDev), Fab Standard License: furniture and rooms of the second castle, the Keep.
+- Unreal Engine 5.6 under the Unreal Engine EULA.
+- This product includes software developed by the OpenSSL Project for use in the OpenSSL Toolkit (https://www.openssl.org/), and cryptographic software written by Eric Young (eay@cryptsoft.com).
+
+Our own work
+
+- The castle, the eight swords, the shields and the arms painted on them, the banner, all materials, the effects and the code.
+
+Made with Claude.

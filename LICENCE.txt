@@ -1,0 +1,35 @@
+﻿KNIGHTWALKER - CLOSED BETA
+A game by ATLAS-XV
+
+Licence for players
+
+1. You may install Knightwalker and play it, free of charge, alone and with others. You may record it, stream it and share what you recorded.
+
+2. This is a test version. Things may break, change or disappear, and your progress may be reset. It may stop working at any time.
+   As long as the account page of the game offers it, whoever makes an account is a Knight Master: every knight and every sword of the game, those that come later too, and the sign beside
+   the name stay with that account, also when the finished game is out. Only the Eternal Blade has to be earned by everybody.
+
+3. Please do not sell it, do not put changed copies of it on the net, do not take it apart to copy its code, pictures, models or sounds, and do not use
+   programs that give you an advantage over other players. What the law of your country allows you in any case stays allowed.
+   This does not touch the works of other people that are named in CREDITS.txt under a Creative Commons licence, under the SIL Open Font License or as public domain:
+   for them their own licences hold, and you find the originals at the addresses written there.
+
+4. Playing with others uses Epic Online Services by Epic Games, which knows you by a random number, not by your name. When two players are connected directly,
+   their computers learn each other's internet address, as in most games without a server of its own. The launcher asks GitHub for new versions.
+   The game asks our own server, which runs at Cloudflare, each time it starts; like every server it sees your internet address while it answers.
+   You can play without an account. If you make one, it is a name and a password, never an e-mail. Please do not use your real name: other players see the name.
+   The password itself never leaves your computer. What our server keeps, why, for how long, and whom you can write to, stands in the game: Account, What we keep
+   about you. You can delete your account there yourself. An account belongs to one person; please do not sell it. We may take away names that insult others.
+
+   Matches against other players are watched by Easy Anti-Cheat of Epic Games. It is put in as a service of Windows, which asks you for it once, and it works only while the game
+   runs: it looks at the game, at the programs beside it and at the settings of Windows, and tells Epic Games what it needs to find cheats (epicgames.com/privacypolicy).
+   Without it you can still play with friends. The button Remove in the launcher takes it away together with the game.
+
+5. The game is given as it is, without any warranty. As far as the law allows, neither ATLAS-XV nor Epic Games nor any other maker of a
+   part of it is liable for damage that comes from using it. Epic Games and the other makers have no duty to give help or support for it.
+
+6. Knightwalker uses Unreal(R) Engine. Unreal(R) is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
+   Unreal(R) Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
+   The names of everybody whose work is in the game stand in CREDITS.txt, the licences of the parts in the folder Licences.
+
+7. If you do not agree, please do not install it. To end this licence, delete the game.
