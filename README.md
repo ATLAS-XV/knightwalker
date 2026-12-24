@@ -9,3 +9,5 @@ Sword against sword. A game by **ATLAS-XV**. Closed beta, free, for Windows 10 a
 If Windows stops it, choose **More info**, then **Run anyway**.
 
 [Help](HELP.md) · [Licence](LICENCE.txt) · [Credits](CREDITS.txt)
+
+<sub>© 2026 ATLAS-XV. Not open source.</sub>

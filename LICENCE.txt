@@ -9,7 +9,8 @@ Licence for players
    As long as the account page of the game offers it, whoever makes an account is a Knight Master: every knight and every sword of the game, those that come later too, and the sign beside
    the name stay with that account, also when the finished game is out. Only the Eternal Blade has to be earned by everybody.
 
-3. Please do not sell it, do not put changed copies of it on the net, do not take it apart to copy its code, pictures, models or sounds, and do not use
+3. Knightwalker is not open source. The game, its code, its name and its pictures stay the property of ATLAS-XV; this licence lets you play it and gives you no other rights to them.
+   Please do not sell it, do not put changed copies of it on the net, do not take it apart to copy its code, pictures, models or sounds, and do not use
    programs that give you an advantage over other players. What the law of your country allows you in any case stays allowed.
    This does not touch the works of other people that are named in CREDITS.txt under a Creative Commons licence, under the SIL Open Font License or as public domain:
    for them their own licences hold, and you find the originals at the addresses written there.
