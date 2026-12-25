@@ -15,12 +15,15 @@ Licence for players
    This does not touch the works of other people that are named in CREDITS.txt under a Creative Commons licence, under the SIL Open Font License or as public domain:
    for them their own licences hold, and you find the originals at the addresses written there.
 
-4. Playing with others uses Epic Online Services by Epic Games, which knows you by a random number, not by your name. When two players are connected directly,
-   their computers learn each other's internet address, as in most games without a server of its own. The launcher asks GitHub for new versions.
-   The game asks our own server, which runs at Cloudflare, each time it starts; like every server it sees your internet address while it answers.
+4. Playing with others uses Epic Online Services by Epic Games, which knows you by a random number, not by your name. All matches go by way of Epic,
+   so other players do not learn your internet address; only if you type the address of a computer yourself, that computer sees yours. The launcher asks GitHub for new versions.
+   The game asks our own server, which runs at Cloudflare, each time it starts and every few minutes while it is open, to count how many are online and, if you are signed in,
+   more often, to show your friends that you are there and to bring your lobby and your messages to them; like every server it sees your internet address while it answers.
    You can play without an account. If you make one, it is a name and a password, never an e-mail. Please do not use your real name: other players see the name.
    The password itself never leaves your computer. What our server keeps, why, for how long, and whom you can write to, stands in the game: Account, What we keep
    about you. You can delete your account there yourself. An account belongs to one person; please do not sell it. We may take away names that insult others.
+   Be fair to others in what you write, too: you can mute, block and report a player in the game. We read reports, and we may take away the account of somebody who insults
+   others again and again.
 
    Matches against other players are watched by Easy Anti-Cheat of Epic Games. It is put in as a service of Windows, which asks you for it once, and it works only while the game
    runs: it looks at the game, at the programs beside it and at the settings of Windows, and tells Epic Games what it needs to find cheats (epicgames.com/privacypolicy).

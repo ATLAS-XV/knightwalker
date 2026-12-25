@@ -16,3 +16,4 @@ After a crash also the newest folder in `%LOCALAPPDATA%\Knightwalker\Saved\Crash
 **Windows asks for permission.** Matches against other players use Easy Anti-Cheat, which Windows puts in once. Without it you can play with friends only.
 
 **Removing the game.** Press **Remove** in the launcher. Settings and progress lie in `%LOCALAPPDATA%\Knightwalker`.
+On a computer that is not yours, sign out in the game before you remove it. Your account stays.
