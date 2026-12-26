@@ -2,7 +2,9 @@
 
 # Knightwalker
 
-Sword against sword. A game by **ATLAS-XV**. Closed beta, free, for Windows 10 and 11.
+Sword against sword. A game by **ATLAS-XV**. Open beta, free, for Windows 10 and 11.
+
+Make an account during the open beta, and the black sword **Abyss of Souls** is yours for ever.
 
 ## [Download](../../releases/latest/download/KnightwalkerLauncher.exe)
 

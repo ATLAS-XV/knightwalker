@@ -149,6 +149,6 @@ Other licences
 
 Our own work
 
-- The castle, the eight swords, the shields and the arms painted on them, the banner, all materials, the effects and the code.
+- The castle, all swords not named above, the shields and the arms painted on them, the banner, all materials, the effects and the code.
 
 Made with Claude.
