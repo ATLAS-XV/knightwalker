@@ -13,7 +13,7 @@ If *Smart App Control* of Windows 11 blocks it, the game cannot run on that comp
 **Something is broken.** Write to the address in the game: Account, **What we keep about you**. Send the version from the main menu and the file `%LOCALAPPDATA%\Knightwalker\Saved\beta_notes.txt`: times, your graphics card and network errors, no names and no addresses.
 After a crash also the newest folder in `%LOCALAPPDATA%\Knightwalker\Saved\Crashes`. Send that one only in private: it can hold the name of your Windows user and parts of the memory of the game.
 
-**Windows asks for permission.** Matches against other players use Easy Anti-Cheat, which Windows puts in once. Without it you can play with friends only.
+**Windows asks for permission.** Matches against other players use Easy Anti-Cheat, which Windows puts in once. Without it you can play with friends or against bots.
 
 **Removing the game.** Press **Remove** in the launcher. Settings and progress lie in `%LOCALAPPDATA%\Knightwalker`.
 On a computer that is not yours, sign out in the game before you remove it. Your account stays.
