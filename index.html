@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Knightwalker, a free sword fighting game</title>
+<meta name="description" content="Sword against sword. A free multiplayer game with knights for Windows, by ATLAS-XV. Open beta: make an account and the black sword Abyss of Souls is yours for ever.">
+<meta name="theme-color" content="#14110f">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://atlas-xv.github.io/knightwalker/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Knightwalker">
+<meta property="og:title" content="Knightwalker, a free sword fighting game">
+<meta property="og:description" content="Sword against sword. A free multiplayer game with knights for Windows, by ATLAS-XV. Open beta: make an account and the black sword Abyss of Souls is yours for ever.">
+<meta property="og:url" content="https://atlas-xv.github.io/knightwalker/">
+<meta property="og:image" content="https://atlas-xv.github.io/knightwalker/cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A knight in a red cloak, both hands on his sword, before a castle.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Knightwalker", "url": "https://atlas-xv.github.io/knightwalker/", "image": "https://atlas-xv.github.io/knightwalker/cover.jpg", "description": "Sword against sword. A free multiplayer game with knights for Windows, by ATLAS-XV. Open beta: make an account and the black sword Abyss of Souls is yours for ever.", "genre": "Fighting game", "playMode": "MultiPlayer", "gamePlatform": "PC", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "Game", "author": {"@type": "Organization", "name": "ATLAS-XV"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/Cinzel-Bold.woff2" crossorigin>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="helm.png">
+<link rel="stylesheet" href="style.css?v=bd633d23">
+<script src="site.js?v=8fdecb17" defer></script>
+</head>
+<body>
+<svg class="tools" width="0" height="0" aria-hidden="true"><clipPath id="arch" clipPathUnits="objectBoundingBox"><path d="M0 1V.36C0 .2 .22 .07 .5 0 .78 .07 1 .2 1 .36V1z"/></clipPath></svg>
+<a class="skip" href="#main">Skip to the page</a>
+<header>
+  <a class="home" href="#top" aria-label="Knightwalker"><img src="favicon.png" width="48" height="48" alt="">Knightwalker</a>
+  <nav aria-label="Page"><a href="#fight">Fight</a><a href="#knights">Knights</a><a href="#swords">Swords</a><a href="#castles">Castles</a><a href="#help">Help</a></nav>
+  <a class="plate little" href="https://github.com/ATLAS-XV/knightwalker/releases/latest/download/KnightwalkerLauncher.exe" data-get>Download</a>
+</header>
+<main id="main">
+<section class="hero" id="top">
+  <img class="cover" src="img/hero.webp" width="1254" height="1254" alt="A knight in a torn red cloak, both hands on his sword. Behind him a burnt field and a castle." fetchpriority="high">
+  <div class="call">
+    <h1><span class="unseen">Knightwalker: </span>Sword against sword</h1>
+    <p>A free game against real players. Open beta for Windows.</p>
+    <div class="ways"><a class="plate" href="https://github.com/ATLAS-XV/knightwalker/releases/latest/download/KnightwalkerLauncher.exe" data-get>Download</a><a class="film" href="film/trailer.mp4" data-film><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>Watch the trailer</a></div>
+  </div>
+</section>
+
+<section class="gift" id="gift">
+  <img class="blade" src="img/abyssofsouls_long.webp" width="2800" height="840" loading="lazy" decoding="async" alt="A long black sword. On its blade shines ABYSS OF SOULS.">
+  <div class="words"><h2>Abyss of Souls</h2><p>Make an account during the open beta, and this sword is yours for ever, with the sign of the beta testers beside your name.</p><img class="sign" src="img/tester.webp" width="256" height="256" loading="lazy" decoding="async" alt="The sign: a black sword on blue"></div>
+</section>
+
+<section class="fight" id="fight">
+  <div class="band">
+    <div class="words"><h2>Every blow has a side</h2><p>It comes from the left, from the right or from above. Hold your guard on that side and you stop it. Only orange goes through: dodge it. Strike back with a heavy attack while the sign is white, and you parry.</p></div>
+    <div class="duel" id="duel" tabindex="-1">
+      <video data-poster="film/foe.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"><source src="film/foe_s.mp4" type="video/mp4" media="(max-width: 760px)"><source src="film/foe.mp4" type="video/mp4"></video>
+      <svg class="ring" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
+      <div class="life"><i></i><i></i><i></i></div>
+      <div class="sides" hidden><button type="button" data-side="0">Guard left</button><button type="button" data-side="1">Guard above</button><button type="button" data-side="2">Guard right</button></div>
+      <p class="said" role="status"></p>
+      <button type="button" class="plate begin" id="begin" hidden>Try your guard</button>
+      <button type="button" class="halt" hidden>Pause</button>
+    </div>
+    <dl class="keys"><div><dt><kbd>Left Ctrl</kbd></dt><dd>Lock on</dd></div><div><dt><kbd>←</kbd><kbd>↑</kbd><kbd>→</kbd> or mouse, locked on</dt><dd>Guard</dd></div><div><dt><kbd>Left click</kbd></dt><dd>Light attack</dd></div><div><dt><kbd>Right click</kbd></dt><dd>Heavy attack, parry</dd></div><div><dt><kbd>E</kbd></dt><dd>Guard break</dd></div><div><dt><kbd>Q</kbd></dt><dd>Feint</dd></div><div><dt><kbd>F</kbd></dt><dd>Sweep</dd></div><div><dt><kbd>Space</kbd></dt><dd>Dodge</dd></div></dl>
+  </div>
+  <div class="strike"><video data-poster="film/blow.jpg" width="1600" height="900" controls muted loop playsinline preload="none" aria-label="A Templar parries the Black Knight and strikes him down."><source src="film/blow_s.mp4" type="video/mp4" media="(max-width: 760px)"><source src="film/blow.mp4" type="video/mp4"></video><button type="button" class="halt" hidden>Pause</button></div>
+</section>
+
+<section class="wall" id="knights">
+  <div class="band">
+    <div class="words"><h2>Eight knights</h2><p>The Templar is yours from the start. The others you earn by fighting.</p></div>
+    <ul class="arcade">
+    <li><div class="arch"><div class="hole"><img src="img/templar.webp" width="520" height="840" loading="lazy" decoding="async" alt=""></div></div><h3>Templar</h3><p>Poor Fellow-Soldiers of Christ and of the Temple of Solomon, 1119 to 1312. White mantle, red cross.</p></li>
+    <li><div class="arch"><div class="hole"><img src="img/hospitaller.webp" width="520" height="840" loading="lazy" decoding="async" alt=""></div></div><h3>Hospitaller</h3><p>Knights of Saint John of Jerusalem. They nursed the sick, and held the strongest castles of the Holy Land.</p></li>
+    <li><div class="arch"><div class="hole"><img src="img/england.webp" width="520" height="840" loading="lazy" decoding="async" alt=""></div></div><h3>Knight of England</h3><p>The cross of Saint George. At Crecy and Poitiers he got off his horse and waited.</p></li>
+    <li><div class="arch"><div class="hole"><img src="img/france.webp" width="520" height="840" loading="lazy" decoding="async" alt=""></div></div><h3>Knight of France</h3><p>Gold lilies on blue. The heaviest horsemen of the Hundred Years War, here on foot.</p></li>
+    <li><div class="arch"><div class="hole"><img src="img/iron.webp" width="520" height="840" loading="lazy" decoding="async" alt=""></div></div><h3>Iron Knight</h3><p>Studded plate and black cloth. He walks slowly, because he never has to walk back.</p></li>
+    <li><div class="arch"><div class="hole"><img src="img/blackknight.webp" width="520" height="840" loading="lazy" decoding="async" alt=""></div></div><h3>Black Knight</h3><p>No lord, no arms, no name. He bars the bridge and waits for whoever comes.</p></li>
+    <li><div class="arch"><div class="hole"><img src="img/champion.webp" width="520" height="840" loading="lazy" decoding="async" alt=""></div></div><h3>Champion</h3><p>Engraved from helm to heel. He won it in the lists, and he means to keep it.</p></li>
+    <li><div class="arch"><div class="hole"><img src="img/gilded.webp" width="520" height="840" loading="lazy" decoding="async" alt=""></div></div><h3>Golden Knight</h3><p>A king&#x27;s ransom on one pair of shoulders.</p></li>
+    </ul>
+  </div>
+  <div class="band" id="swords">
+    <div class="words"><h2>Twelve swords</h2><p>The first eight are yours from the start. Touch one.</p></div>
+    <div class="scroll" tabindex="0" role="group" aria-label="The swords, side by side in their true length"><ul class="rack">
+      <li><button type="button" id="hang-ShortSword" aria-controls="say-ShortSword" aria-pressed="false"><img src="img/shortsword.webp" width="220" height="800" loading="lazy" decoding="async" alt=""><span>Short sword</span></button></li>
+      <li><button type="button" id="hang-Falchion" aria-controls="say-Falchion" aria-pressed="false"><img src="img/falchion.webp" width="220" height="800" loading="lazy" decoding="async" alt=""><span>Falchion</span></button></li>
+      <li><button type="button" id="hang-ArmingSword" aria-controls="say-ArmingSword" aria-pressed="false"><img src="img/armingsword.webp" width="220" height="800" loading="lazy" decoding="async" alt=""><span>Arming sword</span></button></li>
+      <li><button type="button" id="hang-BastardSword" aria-controls="say-BastardSword" aria-pressed="false"><img src="img/bastardsword.webp" width="220" height="800" loading="lazy" decoding="async" alt=""><span>Bastard sword</span></button></li>
+      <li><button type="button" id="hang-Longsword" aria-controls="say-Longsword" aria-pressed="false"><img src="img/longsword.webp" width="220" height="800" loading="lazy" decoding="async" alt=""><span>Longsword</span></button></li>
+      <li><button type="button" id="hang-Estoc" aria-controls="say-Estoc" aria-pressed="false"><img src="img/estoc.webp" width="220" height="800" loading="lazy" decoding="async" alt=""><span>Estoc</span></button></li>
+      <li><button type="button" id="hang-WarSword" aria-controls="say-WarSword" aria-pressed="false"><img src="img/warsword.webp" width="220" height="800" loading="lazy" decoding="async" alt=""><span>Great war sword</span></button></li>
+      <li><button type="button" id="hang-TwoHander" aria-controls="say-TwoHander" aria-pressed="false"><img src="img/twohander.webp" width="220" height="800" loading="lazy" decoding="async" alt=""><span>Two-handed sword</span></button></li>
+      <li><button type="button" id="hang-Zweihander" aria-controls="say-Zweihander" aria-pressed="false"><img src="img/zweihander.webp" width="220" height="800" loading="lazy" decoding="async" alt=""><span>Zweihander</span></button></li>
+      <li><button type="button" id="hang-AbyssOfSouls" aria-controls="say-AbyssOfSouls" aria-pressed="false"><img src="img/abyssofsouls.webp" width="220" height="800" loading="lazy" decoding="async" alt=""><span>Abyss of Souls</span></button></li>
+      <li><button type="button" id="hang-Excalibur" aria-controls="say-Excalibur" aria-pressed="false"><img src="img/excalibur.webp" width="220" height="800" loading="lazy" decoding="async" alt=""><span>Excalibur</span></button></li>
+      <li><button type="button" id="hang-EternalBlade" aria-controls="say-EternalBlade" aria-pressed="false"><img src="img/eternalblade.webp" width="220" height="800" loading="lazy" decoding="async" alt=""><span>Eternal Blade</span></button></li>
+    </ul></div>
+    <div class="told" id="told" aria-live="polite">
+      <article id="say-ShortSword"><div><h3>Short sword</h3><p>Broad and pointed, about 1300. The fastest hand in the yard, but you must stand close.</p></div><dl class="bars"><dt>Speed</dt><dd><meter min="0" max="100" value="72">72%</meter></dd><dt>Damage</dt><dd><meter min="0" max="100" value="26">26%</meter></dd><dt>Defence</dt><dd><meter min="0" max="100" value="37">37%</meter></dd><dt>Reach</dt><dd><meter min="0" max="100" value="31">31%</meter></dd><dt>Stamina</dt><dd><meter min="0" max="100" value="91">91%</meter></dd></dl></article>
+      <article id="say-Falchion"><div><h3>Falchion</h3><p>England and France, from 1200. A quick chopping blade that bites through a guard.</p></div><dl class="bars"><dt>Speed</dt><dd><meter min="0" max="100" value="61">61%</meter></dd><dt>Damage</dt><dd><meter min="0" max="100" value="50">50%</meter></dd><dt>Defence</dt><dd><meter min="0" max="100" value="31">31%</meter></dd><dt>Reach</dt><dd><meter min="0" max="100" value="35">35%</meter></dd><dt>Stamina</dt><dd><meter min="0" max="100" value="58">58%</meter></dd></dl></article>
+      <article id="say-ArmingSword"><div><h3>Arming sword</h3><p>The sword of Templars and crusaders, with a shield. Good at everything.</p></div><dl class="bars"><dt>Speed</dt><dd><meter min="0" max="100" value="50">50%</meter></dd><dt>Damage</dt><dd><meter min="0" max="100" value="50">50%</meter></dd><dt>Defence</dt><dd><meter min="0" max="100" value="50">50%</meter></dd><dt>Reach</dt><dd><meter min="0" max="100" value="50">50%</meter></dd><dt>Stamina</dt><dd><meter min="0" max="100" value="50">50%</meter></dd></dl></article>
+      <article id="say-BastardSword"><div><h3>Bastard sword</h3><p>A hand and a half, about 1400. More weight behind the blow, paid for with the shield.</p></div><dl class="bars"><dt>Speed</dt><dd><meter min="0" max="100" value="43">43%</meter></dd><dt>Damage</dt><dd><meter min="0" max="100" value="72">72%</meter></dd><dt>Defence</dt><dd><meter min="0" max="100" value="21">21%</meter></dd><dt>Reach</dt><dd><meter min="0" max="100" value="56">56%</meter></dd><dt>Stamina</dt><dd><meter min="0" max="100" value="37">37%</meter></dd></dl></article>
+      <article id="say-Longsword"><div><h3>Longsword</h3><p>Two hands, from 1350. Long chains, for a man who parries instead of hiding.</p></div><dl class="bars"><dt>Speed</dt><dd><meter min="0" max="100" value="37">37%</meter></dd><dt>Damage</dt><dd><meter min="0" max="100" value="84">84%</meter></dd><dt>Defence</dt><dd><meter min="0" max="100" value="16">16%</meter></dd><dt>Reach</dt><dd><meter min="0" max="100" value="62">62%</meter></dd><dt>Stamina</dt><dd><meter min="0" max="100" value="25">25%</meter></dd></dl></article>
+      <article id="say-Estoc"><div><h3>Estoc</h3><p>Made to find the gaps of plate armour. A very long reach, but a raised guard stops it.</p></div><dl class="bars"><dt>Speed</dt><dd><meter min="0" max="100" value="33">33%</meter></dd><dt>Damage</dt><dd><meter min="0" max="100" value="87">87%</meter></dd><dt>Defence</dt><dd><meter min="0" max="100" value="4">4%</meter></dd><dt>Reach</dt><dd><meter min="0" max="100" value="75">75%</meter></dd><dt>Stamina</dt><dd><meter min="0" max="100" value="23">23%</meter></dd></dl></article>
+      <article id="say-WarSword"><div><h3>Great war sword</h3><p>The big sword of the crusades, about 1250. Even a blocked blow hurts.</p></div><dl class="bars"><dt>Speed</dt><dd><meter min="0" max="100" value="28">28%</meter></dd><dt>Damage</dt><dd><meter min="0" max="100" value="90">90%</meter></dd><dt>Defence</dt><dd><meter min="0" max="100" value="8">8%</meter></dd><dt>Reach</dt><dd><meter min="0" max="100" value="63">63%</meter></dd><dt>Stamina</dt><dd><meter min="0" max="100" value="18">18%</meter></dd></dl></article>
+      <article id="say-TwoHander"><div><h3>Two-handed sword</h3><p>Almost the height of a man, from 1400. Slow and frightening. Everyone sees it coming.</p></div><dl class="bars"><dt>Speed</dt><dd><meter min="0" max="100" value="20">20%</meter></dd><dt>Damage</dt><dd><meter min="0" max="100" value="91">91%</meter></dd><dt>Defence</dt><dd><meter min="0" max="100" value="4">4%</meter></dd><dt>Reach</dt><dd><meter min="0" max="100" value="72">72%</meter></dd><dt>Stamina</dt><dd><meter min="0" max="100" value="7">7%</meter></dd></dl></article>
+      <article id="say-Zweihander"><div><h3>Zweihander</h3><p>Germany, about 1570. Nothing in the armoury hits harder, nothing is slower, and nothing goes through its guard.</p></div><dl class="bars"><dt>Speed</dt><dd><meter min="0" max="100" value="4">4%</meter></dd><dt>Damage</dt><dd><meter min="0" max="100" value="100">100%</meter></dd><dt>Defence</dt><dd><meter min="0" max="100" value="100">100%</meter></dd><dt>Reach</dt><dd><meter min="0" max="100" value="74">74%</meter></dd><dt>Stamina</dt><dd><meter min="0" max="100" value="4">4%</meter></dd></dl></article>
+      <article id="say-AbyssOfSouls"><div><h3>Abyss of Souls</h3><p>Given to the beta testers, and never again.</p></div><dl class="bars"><dt>Speed</dt><dd><meter min="0" max="100" value="4">4%</meter></dd><dt>Damage</dt><dd><meter min="0" max="100" value="100">100%</meter></dd><dt>Defence</dt><dd><meter min="0" max="100" value="100">100%</meter></dd><dt>Reach</dt><dd><meter min="0" max="100" value="74">74%</meter></dd><dt>Stamina</dt><dd><meter min="0" max="100" value="4">4%</meter></dd></dl></article>
+      <article id="say-Excalibur"><div><h3>Excalibur</h3><p>Take me up, says one side of the blade. Cast me away, says the other.</p></div><dl class="bars"><dt>Speed</dt><dd><meter min="0" max="100" value="70">70%</meter></dd><dt>Damage</dt><dd><meter min="0" max="100" value="100">100%</meter></dd><dt>Defence</dt><dd><meter min="0" max="100" value="87">87%</meter></dd><dt>Reach</dt><dd><meter min="0" max="100" value="79">79%</meter></dd><dt>Stamina</dt><dd><meter min="0" max="100" value="99">99%</meter></dd></dl></article>
+      <article id="say-EternalBlade"><div><h3>Eternal Blade</h3><p>It has not gone out since the first Eternal took it up.</p></div><dl class="bars"><dt>Speed</dt><dd><meter min="0" max="100" value="70">70%</meter></dd><dt>Damage</dt><dd><meter min="0" max="100" value="100">100%</meter></dd><dt>Defence</dt><dd><meter min="0" max="100" value="87">87%</meter></dd><dt>Reach</dt><dd><meter min="0" max="100" value="79">79%</meter></dd><dt>Stamina</dt><dd><meter min="0" max="100" value="99">99%</meter></dd></dl></article>
+    </div>
+  </div>
+</section>
+
+<section class="castles" id="castles">
+  <h2 class="unseen">Three castles</h2>
+  <figure><button type="button" class="shot wide" data-m="0" data-n="1"><img src="img/castle_0_1.webp" srcset="img/castle_0_1_s.webp 800w, img/castle_0_1.webp 1600w" sizes="100vw" width="1600" height="900" loading="lazy" decoding="async" alt="A Templar and a golden knight fight around the statue in the courtyard."></button><figcaption><h3>The Courtyard</h3><p>Three against three, around the stone king.</p></figcaption></figure>
+  <figure><button type="button" class="shot " data-m="1" data-n="3"><img src="img/castle_1_3.webp" srcset="img/castle_1_3_s.webp 800w, img/castle_1_3.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" width="1600" height="900" loading="lazy" decoding="async" alt="Two knights fight on a shining cross in the floor."></button><figcaption><h3>The Keep</h3><p>Five against five, through eight rooms.</p></figcaption></figure>
+  <figure><button type="button" class="shot " data-m="2" data-n="1"><img src="img/castle_2_1.webp" srcset="img/castle_2_1_s.webp 800w, img/castle_2_1.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" width="1600" height="900" loading="lazy" decoding="async" alt="A Templar and a Hospitaller fight in the snow of a ruined abbey."></button><figcaption><h3>The Abbey</h3><p>One against one, in the snow.</p></figcaption></figure>
+</section>
+
+<section class="ranks" id="ranks">
+  <div class="band">
+    <div class="words"><h2>Only real players</h2><p>Normal and ranked matches are never filled with bots.</p></div>
+    <ol><li><img src="img/rank_0.webp" width="256" height="256" loading="lazy" decoding="async" alt=""><span>Bronze</span></li><li><img src="img/rank_1.webp" width="256" height="256" loading="lazy" decoding="async" alt=""><span>Silver</span></li><li><img src="img/rank_2.webp" width="256" height="256" loading="lazy" decoding="async" alt=""><span>Gold</span></li><li><img src="img/rank_3.webp" width="256" height="256" loading="lazy" decoding="async" alt=""><span>Knight</span></li><li><img src="img/rank_4.webp" width="256" height="256" loading="lazy" decoding="async" alt=""><span>Lord</span></li><li><img src="img/rank_5.webp" width="256" height="256" loading="lazy" decoding="async" alt=""><span>Master</span></li></ol>
+    <p class="also">With friends you make a lobby, choose the sides and the castle, and let bots take the empty places if you like. Alone, you train against them.</p>
+  </div>
+</section>
+
+<section class="help" id="help">
+  <div class="band">
+    <div class="get">
+      <svg class="cross" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 43C47 27 41 12 33 4h34c-8 8-14 23-17 39zM57 50c16-3 31-9 39-17v34c-8-8-23-14-39-17zM50 57c3 16 9 31 17 39H33c8-8 14-23 17-39zM43 50C27 53 12 59 4 67V33c8 8 23 14 39 17z"/><circle cx="50" cy="50" r="7"/></svg>
+      <h2>Download</h2>
+      <a class="plate" href="https://github.com/ATLAS-XV/knightwalker/releases/latest/download/KnightwalkerLauncher.exe" data-get>Knightwalker for Windows</a>
+      <p>Free. The small launcher fetches the game, about 1.2 GB, and keeps it up to date.</p>
+      <ul class="needs"><li>Windows 10 or 11, 64-bit</li><li>Graphics card with 4 GB</li><li>8 GB of memory</li><li>4 GB of free disk space</li></ul>
+    </div>
+    <div class="ask">
+      <details open><summary>Windows or the browser stops it</summary><p>The game is new and has no bought signature. Take it only from this page, never from a chat or another player.</p><p>Edge: the three dots beside the file, <b>Keep</b>, <b>Show more</b>, <b>Keep anyway</b>. Chrome: <b>Keep</b>. Windows: <b>More info</b>, <b>Run anyway</b>.</p><p>If Smart App Control of Windows 11 blocks it, the game cannot run on that computer yet.</p></details>
+      <details><summary>Friends cannot join</summary><p>All of you need the same version, and Knightwalker must be allowed to use the network.</p></details>
+      <details><summary>Controllers</summary><p>Xbox controllers work. PlayStation controllers work through Steam or DS4Windows.</p></details>
+      <details><summary>Windows asks for permission</summary><p>Matches against other players use Easy Anti-Cheat, which Windows puts in once. Without it you can play with friends or against bots.</p></details>
+      <details><summary>Your account</summary><p>A name and a password. No email, no real name. You can delete it in the game at any time.</p></details>
+      <details><summary>Removing the game</summary><p>Press <b>Remove</b> in the launcher. Your account stays. On a computer that is not yours, sign out in the game first.</p></details>
+      <p class="more"><a href="https://github.com/ATLAS-XV/knightwalker/blob/main/HELP.md">More help</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <p class="maker">ATLAS-XV</p>
+  <nav aria-label="More"><a href="licence.html">Licence</a><a href="credits.html">Credits</a></nav>
+  <p class="small">© 2026 ATLAS-XV. Not open source. This page has no ads, no cookies and no tracking. GitHub keeps it online and logs internet addresses for security: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">its privacy statement</a>.</p>
+  <p class="small">Knightwalker uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Made with Claude.</p>
+</footer>
+
+<dialog id="film" aria-label="Trailer"><video width="1600" height="900" controls playsinline preload="none" data-poster="film/blow.jpg" data-src="film/trailer.mp4"></video><button type="button" class="shut" data-shut>Close</button></dialog>
+<dialog id="look" aria-label="Picture"><img alt="" width="1600" height="900"><div class="turn"><button type="button" data-turn="-1">Back</button><span aria-live="polite"></span><button type="button" data-turn="1">Next</button></div><button type="button" class="shut" data-shut>Close</button></dialog>
+<dialog id="got" aria-labelledby="gotit"><h2 id="gotit" tabindex="-1" autofocus>Your download begins</h2>
+  <ol><li>Open <b>KnightwalkerLauncher.exe</b>.</li><li>If Windows stops it: <b>More info</b>, then <b>Run anyway</b>.</li><li>Press <b>Install</b>, and make your account in the game.</li></ol>
+  <p>Nothing happens? <a href="https://github.com/ATLAS-XV/knightwalker/releases/latest/download/KnightwalkerLauncher.exe">Download again</a>.</p><button type="button" class="shut" data-shut>Close</button></dialog>
+</body>
+</html>
