@@ -43,8 +43,6 @@ Creative Commons Attribution 4.0, commercial use allowed. All of them were chang
 - St. Lazarus knight by count_zero, https://sketchfab.com/3d-models/st-lazarus-knight-2db06d6b4e114e27b4b6276e2b47fa9e: our Templar.
 - Templar Helmet by Marlon6598, https://sketchfab.com/3d-models/templar-helmet-a7aa70a9ba014d36bd2661a261ec6029: his great helm.
 - Knight Hospitaller by count_zero, https://sketchfab.com/3d-models/knight-hospitaller-2318180827be459e8318cc3ec6ef8f40.
-- 5 Piece Heavy Armor - MetaHuman (rigged) by DevonLux, https://sketchfab.com/3d-models/5-piece-heavy-armor-metahuman-rigged-38758fc7c96847d78dd5f6da4c3db1db,
-  made from Mercenary by Fghdd42, https://sketchfab.com/3d-models/mercenary-69439353368d4a99b358f7211a82d9c2: our English knight.
 - knight by sanyaork, https://sketchfab.com/3d-models/knight-b05342642ee1475985c746a5b64332fc: our French knight.
 - Medieval Bascinet with Visor by Pete.Panousis, https://sketchfab.com/3d-models/medieval-bascinet-with-visor-016b0f84c7394b5ca2006c1af3ba6aec: his helmet.
 - Medieval Knight | Sculpture | Game ready by by__Rx, https://sketchfab.com/3d-models/medieval-knight-sculpture-game-ready-6cdd055b4afa41eb9360dbbfe75c7f10: our Champion.
@@ -60,6 +58,10 @@ Models and textures from Poly Haven (https://polyhaven.com/license):
 - Textures: castle_wall_slates, monastery_stone_floor, brown_mud_03, burned_ground_01, medieval_wood, dark_wooden_planks, rust_coarse_01, rough_linen, brown_leather, rock_boulder_dry, roof_slates_02, rock_tile_floor, snow_02, snow_03
 - Models: dead_quiver_trunk, gothic_statue, rock_09, wine_barrel_01, wooden_barrels_01, wooden_bucket_01, wooden_crate_01, wooden_crate_02, wooden_lantern_01, large_castle_door
 - Sky: fouriesburg_mountain_cloudy, snow_field_puresky
+
+Movements with a sword for two hands, and the stance before an enemy:
+
+- DarkHorizon Animations, ATLAS-XV https://github.com/ATLAS-XV/dark-horizon-animations, built on the Universal Animation Library 1 and 2 of Quaternius https://quaternius.com; cut, timed and fitted to our knights
 
 Sounds, cut and layered:
 
@@ -149,6 +151,7 @@ Other licences
 
 Our own work
 
+- Four knights, from the first rivet to the last: Knight of England, Lion Knight, King Knight and Black King, after two drawings of ATLAS-XV.
 - The castle, all swords not named above, the shields and the arms painted on them, the banner, all materials, the effects and the code.
 
 Made with Claude.
