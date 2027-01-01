@@ -106,6 +106,12 @@ kbd { display: inline-block; min-width: 28px; margin-right: 4px; padding: 2px 8p
 .arcade { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 48px clamp(14px, 2.4vw, 36px); margin-top: 44px }
 .arcade h3 { padding-top: 16px; border-top: 9px solid #8b8073; box-shadow: inset 0 4px 5px -3px #000 }
 .arcade p { margin-top: 6px; color: #d6cdbf; font-size: 17px; line-height: 1.4 }
+/* The rare ones: wider arches, and the sign of the shop in its own colour. */
+.throne { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px clamp(18px, 3.4vw, 52px); margin-top: 64px }
+.throne h3 { font-size: 26px }
+.arcade .myth, .arcade .legend { font-weight: 700; font-size: 18px }
+.arcade .myth { color: #ff8273 }
+.arcade .legend { color: #ffbf4d }
 /* The arch: dressed stones around, darkness inside, and a torch somewhere on the left, as in the pictures. */
 .arch { clip-path: url(#arch); padding: clamp(10px, 1.2vw, 17px) clamp(10px, 1.2vw, 17px) 0; background: repeating-conic-gradient(from 3deg at 50% 100%, #2a241f 0 .7deg, transparent 0 15deg) 0 0 / 100% 37% no-repeat, repeating-linear-gradient(#2a241f 0 2px, transparent 0 58px) 0 100% / 100% 63% no-repeat, linear-gradient(100deg, #b7a996, #897c6d 50%, #665b50) }
 .hole { clip-path: url(#arch); aspect-ratio: 520 / 840; background: radial-gradient(80% 60% at 26% 40%, #6b4630, #2c211b 60%, #15100d) }
@@ -214,6 +220,8 @@ dialog video, dialog img { width: 100%; max-height: calc(94svh - 60px); object-f
   .fight .band { grid-template: "words" "duel" "keys" / minmax(0, 1fr) }
   .duel { min-height: 0; aspect-ratio: 16 / 10 }
   .arcade { grid-template-columns: 1fr 1fr }
+  /* The two kings stay side by side, as on the board. */
+  .throne li:first-child { grid-column: 1 / 3; width: 50%; margin-inline: auto }
   .ranks ol { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 12px }
   .help .band { grid-template-columns: minmax(0, 1fr) }
   .told article { grid-template-columns: minmax(0, 1fr) }
@@ -228,6 +236,7 @@ dialog video, dialog img { width: 100%; max-height: calc(94svh - 60px); object-f
   .gift .words { grid-template-columns: 1fr } .sign { grid-area: auto; margin-top: 18px }
   .blade { left: 0; translate: -27.5% }
   .castles { grid-template-columns: minmax(0, 1fr) }
+  .throne h3 { font-size: 21px }
   .wide img { aspect-ratio: 16 / 10; min-height: 0 }
   .castles figcaption { padding-top: 60px }
   .duel { aspect-ratio: 1 }
